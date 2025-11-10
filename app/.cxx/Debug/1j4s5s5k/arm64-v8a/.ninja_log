@@ -1,0 +1,22 @@
+# ninja log v5
+1	3475	7842707227886545	CMakeFiles/native-lib.dir/native-lib.cpp.o	ae63056620b9c4c
+3485	3799	7842707231148636	C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/build/intermediates/cxx/Debug/1j4s5s5k/obj/arm64-v8a/libnative-lib.so	b60fc14ce890dfa5
+0	24	0	clean	22d2c71bc3048643
+142	3933	7842713931921290	CMakeFiles/native-lib.dir/native-lib.cpp.o	ae63056620b9c4c
+3934	4339	7842713936981592	C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/build/intermediates/cxx/Debug/1j4s5s5k/obj/arm64-v8a/libnative-lib.so	b60fc14ce890dfa5
+0	15	0	clean	22d2c71bc3048643
+61	3822	7842715531663650	CMakeFiles/native-lib.dir/native-lib.cpp.o	ae63056620b9c4c
+3823	4073	7842715534382185	C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/build/intermediates/cxx/Debug/1j4s5s5k/obj/arm64-v8a/libnative-lib.so	b60fc14ce890dfa5
+1	21	0	clean	22d2c71bc3048643
+725	4240	7842719000423106	CMakeFiles/native-lib.dir/native-lib.cpp.o	ae63056620b9c4c
+4241	4448	7842719002669164	C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/build/intermediates/cxx/Debug/1j4s5s5k/obj/arm64-v8a/libnative-lib.so	b60fc14ce890dfa5
+0	13	0	clean	22d2c71bc3048643
+62	8622	7842728461198590	CMakeFiles/native-lib.dir/native-lib.cpp.o	ae63056620b9c4c
+8624	9167	7842728466893772	C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/build/intermediates/cxx/Debug/1j4s5s5k/obj/arm64-v8a/libnative-lib.so	b60fc14ce890dfa5
+0	17	0	clean	22d2c71bc3048643
+0	13	0	clean	22d2c71bc3048643
+79	4397	7842733127591028	CMakeFiles/native-lib.dir/native-lib.cpp.o	ae63056620b9c4c
+4399	5247	7842733136419683	C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/build/intermediates/cxx/Debug/1j4s5s5k/obj/arm64-v8a/libnative-lib.so	b60fc14ce890dfa5
+1	15	0	clean	22d2c71bc3048643
+50	2625	7842742165747362	CMakeFiles/native-lib.dir/native-lib.cpp.o	ae63056620b9c4c
+2626	2884	7842742168731115	C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/build/intermediates/cxx/Debug/1j4s5s5k/obj/arm64-v8a/libnative-lib.so	b60fc14ce890dfa5

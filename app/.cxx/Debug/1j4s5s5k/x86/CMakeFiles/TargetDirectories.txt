@@ -1,0 +1,3 @@
+C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/.cxx/Debug/1j4s5s5k/x86/CMakeFiles/native-lib.dir
+C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/.cxx/Debug/1j4s5s5k/x86/CMakeFiles/edit_cache.dir
+C:/Users/Devlepa/AndroidStudioProjects/ParcialFinal3/app/.cxx/Debug/1j4s5s5k/x86/CMakeFiles/rebuild_cache.dir
